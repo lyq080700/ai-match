@@ -1,0 +1,151 @@
+# OpenCode 项目配置
+
+## 项目信息
+project:
+  name: ai-match
+  type: fullstack
+  description: 婚恋匹配系统
+  version: 1.0.0
+
+## 项目结构
+structure:
+  frontend:
+    path: web
+    framework: Next.js 14+ (App Router)
+  backend:
+    path: server
+    framework: NestJS
+
+## 技术栈
+techStack:
+  frontend:
+    - Next.js 14+ (App Router)
+    - TypeScript 5.x
+    - Tailwind CSS 3.x
+    - shadcn/ui @latest
+    - Zustand 5.x
+    - React Query 5.x
+    - axios
+    - lodash-es 4.17.21
+    - dayjs 1.11.19
+  backend:
+    - NestJS 10+
+    - TypeScript 5.x
+    - MongoDB
+    - Mongoose
+    - Redis
+    - ioredis
+    - class-validator
+    - class-transformer
+
+## 业务模块
+modules:
+  - name: candidates
+    description: 相亲人员信息管理
+    features:
+      - 人员列表展示
+      - 人员详情查看
+      - 人员信息新增/编辑/删除
+    fields:
+      - name: 姓名
+        type: string
+        required: true
+      - name: 年龄
+        type: number
+        required: true
+      - name: 性别
+        type: enum
+        required: true
+        values: [male, female]
+      - name: 学历
+        type: string
+        required: true
+      - name: 年收入
+        type: number
+        required: true
+      - name: 工作
+        type: string
+        required: true
+      - name: 身高
+        type: number
+        required: true
+      - name: 照片
+        type: array[string]
+        required: false
+      - name: 兴趣爱好
+        type: array[string]
+        required: false
+      - name: 择偶要求
+        type: string
+        required: false
+      - name: 简介
+        type: string
+        required: false
+
+  - name: matching
+    description: AI 匹配度打分
+    features:
+      - 一键匹配（计算最优配对）
+      - 匹配结果展示
+      - 匹配因素详情
+      - 基于反馈优化匹配得分
+    algorithm:
+      - 年龄匹配度计算
+      - 学历匹配度计算
+      - 收入匹配度计算
+      - 兴趣爱好相似度计算
+      - 综合得分加权计算
+
+  - name: feedback
+    description: 反馈优化
+    features:
+      - 匹配反馈记录
+      - 见面情况记录
+      - 匹配得分调整
+
+## API 设计
+api:
+  baseUrl: /api
+  candidates:
+    - GET /candidates - 获取列表
+    - GET /candidates/:id - 获取详情
+    - POST /candidates - 新建
+    - PATCH /candidates/:id - 更新
+    - DELETE /candidates/:id - 删除
+  matching:
+    - POST /matching/match - 执行匹配
+    - POST /matching/optimize - 优化匹配
+    - GET /matching/history/:candidateId - 匹配历史
+  feedback:
+    - POST /feedback - 创建反馈
+    - GET /feedback - 获取反馈列表
+
+## 数据库设计
+database:
+  mongodb:
+    collections:
+      - candidates - 相亲人员
+      - matching_results - 匹配结果
+      - feedback - 反馈记录
+
+## 响应式适配
+responsive:
+  breakpoints:
+    sm: 640px
+    md: 768px
+    lg: 1024px
+    xl: 1280px
+    2xl: 1536px
+  strategy:
+    mobile: 默认样式
+    desktop: "md: 及以上"
+
+## 部署配置
+deployment:
+  frontend:
+    platform: Vercel
+    buildCommand: npm run build
+    outputDirectory: .next
+  backend:
+    platform: Vercel Serverless / Railway / Render
+    port: 3001

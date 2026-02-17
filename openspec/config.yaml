@@ -1,0 +1,55 @@
+schema: spec-driven
+
+# Project context
+context: |
+  # 项目概述
+  这是一个前后端分离的婚恋匹配系统，包含 Web 前端和 NestJS 后端服务。
+  
+  ## 技术栈
+  
+  ### 前端 (web/)
+  - Next.js 14+ (App Router)
+  - TypeScript 5.x
+  - 样式: SCSS Modules + Tailwind CSS + classnames
+  - UI组件: shadcn/ui @latest (基于 Radix UI)
+  - 状态管理: Zustand (客户端) + React Query (服务端)
+  - HTTP: axios
+  - 工具库: lodash-es 4.17.21, dayjs 1.11.19
+  
+  ### 后端 (server/)
+  - NestJS 10+
+  - TypeScript 5.x
+  - 数据库: MongoDB + Mongoose
+  - 缓存: Redis + ioredis
+  - 验证: class-validator + class-transformer
+  
+  ## 部署
+  - 前端: Vercel
+  - 后端: Vercel Serverless / 独立服务器
+  - 适配: PC + H5 响应式
+  
+  ## 业务领域
+  婚恋匹配系统
+  - 相亲人员信息管理（姓名、年龄、学历、年收入、身高、照片、兴趣爱好、择偶要求等）
+  - AI 匹配度打分（基于年龄、学历、年收入、兴趣爱好等维度）
+  - 最优匹配对计算（计算所有组合的匹配得分，返回最优配对）
+  - 反馈优化（根据见面聊天情况调整匹配得分）
+
+# Per-artifact rules
+rules:
+  proposal:
+    - 需求描述清晰，包含业务背景和技术实现方案
+    - 包含前端页面设计和组件结构
+    - 包含后端 API 接口设计（RESTful）
+    - 包含数据库 Schema 设计（MongoDB）
+    - 包含前后端数据类型定义
+  tasks:
+    - 按前后端分离方式组织任务
+    - 前端任务优先完成 API 类型定义和接口封装
+    - 后端任务先完成 Schema 和基础 CRUD
+    - 匹配算法作为独立模块开发
+  specs:
+    - 前端使用 Next.js App Router 目录结构
+    - 后端使用 NestJS 模块化结构
+    - 所有接口使用 TypeScript 类型定义
+    - PC 和 H5 使用 Tailwind CSS 响应式适配
