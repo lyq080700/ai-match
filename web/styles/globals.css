@@ -1,33 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&family=Source+Sans+3:wght@300;400;500;600;700&display=swap');
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 :root {
-  --color-primary: #22c55e;
+  --color-primary: #0F172A;
   --color-primary-foreground: #ffffff;
-  --color-secondary: #f3f4f6;
-  --color-secondary-foreground: #1f2937;
-  --color-background: #ffffff;
-  --color-foreground: #1f2937;
-  --color-muted: #f3f4f6;
-  --color-muted-foreground: #6b7280;
-  --color-border: #e5e7eb;
-  --color-input: #e5e7eb;
-  --color-ring: #22c55e;
+  --color-secondary: #334155;
+  --color-secondary-foreground: #ffffff;
+  --color-cta: #0369A1;
+  --color-cta-foreground: #ffffff;
+  --color-background: #F8FAFC;
+  --color-foreground: #020617;
+  --color-muted: #F1F5F9;
+  --color-muted-foreground: #64748B;
+  --color-border: #E2E8F0;
+  --color-input: #E2E8F0;
+  --color-ring: #0369A1;
 }
 
 .dark {
-  --color-primary: #22c55e;
-  --color-primary-foreground: #ffffff;
-  --color-secondary: #1f2937;
-  --color-secondary-foreground: #f9fafb;
-  --color-background: #111827;
-  --color-foreground: #f9fafb;
-  --color-muted: #1f2937;
-  --color-muted-foreground: #9ca3af;
-  --color-border: #374151;
-  --color-input: #374151;
-  --color-ring: #22c55e;
+  --color-primary: #F8FAFC;
+  --color-primary-foreground: #0F172A;
+  --color-secondary: #1E293B;
+  --color-secondary-foreground: #F8FAFC;
+  --color-cta: #0369A1;
+  --color-cta-foreground: #ffffff;
+  --color-background: #0F172A;
+  --color-foreground: #F8FAFC;
+  --color-muted: #1E293B;
+  --color-muted-foreground: #94A3B8;
+  --color-border: #334155;
+  --color-input: #334155;
+  --color-ring: #0369A1;
 }
 
 * {
@@ -37,4 +43,9 @@
 body {
   background-color: var(--color-background);
   color: var(--color-foreground);
+  font-family: 'Source Sans 3', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Lexend', -apple-system, BlinkMacSystemFont, sans-serif;
 }

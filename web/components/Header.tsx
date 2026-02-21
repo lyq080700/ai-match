@@ -25,7 +25,7 @@ export function Header() {
       className={cn(
         'fixed top-0 left-0 right-0 z-50 transition-all duration-300',
         scrolled 
-          ? 'bg-white/80 dark:bg-gray-900/80 backdrop-blur-md shadow-sm' 
+          ? 'bg-white/80 dark:bg-slate-900/80 backdrop-blur-md shadow-sm' 
           : 'bg-transparent'
       )}
     >
@@ -34,7 +34,7 @@ export function Header() {
           <Link href="/" className="flex items-center gap-2">
             <span className={cn(
               "text-xl font-light transition-colors",
-              scrolled ? 'text-green-600' : isHome ? 'text-white' : 'text-gray-800'
+              scrolled ? 'text-slate-800' : isHome ? 'text-white' : 'text-slate-800'
             )}>
               AI Match
             </span>
@@ -44,8 +44,8 @@ export function Header() {
             <Link 
               href="/profile" 
               className={cn(
-                "text-sm font-medium transition-colors hover:text-green-500",
-                scrolled ? 'text-gray-600 dark:text-gray-300' : isHome ? 'text-white/90' : 'text-gray-600'
+                "text-sm font-medium transition-colors hover:text-slate-600",
+                scrolled ? 'text-slate-600 dark:text-slate-300' : isHome ? 'text-white/90' : 'text-slate-600'
               )}
             >
               个人资料
@@ -53,8 +53,8 @@ export function Header() {
             <Link 
               href="/match" 
               className={cn(
-                "text-sm font-medium transition-colors hover:text-green-500",
-                scrolled ? 'text-gray-600 dark:text-gray-300' : isHome ? 'text-white/90' : 'text-gray-600'
+                "text-sm font-medium transition-colors hover:text-slate-600",
+                scrolled ? 'text-slate-600 dark:text-slate-300' : isHome ? 'text-white/90' : 'text-slate-600'
               )}
             >
               匹配

@@ -89,3 +89,74 @@ export interface UpdateProfileRequest {
   photos?: string[];
   partnerRequirements?: PartnerRequirement;
 }
+
+export interface Member {
+  id: string;
+  name: string;
+  gender: 'male' | 'female';
+  age: number;
+  education: string;
+  income: string;
+  height: number;
+  avatar?: string;
+  photos?: string[];
+  hobbies?: string[];
+  bio?: string;
+  partnerRequirements?: PartnerRequirement;
+  isDeleted?: boolean;
+  createdAt?: string;
+  updatedAt?: string;
+}
+
+export interface MatchRecord {
+  id: string;
+  memberId: string;
+  targetMemberId: string;
+  score: number;
+  status: 'pending' | 'matched' | 'failed';
+  createdAt: string;
+  member?: Member;
+  targetMember?: Member;
+}
+
+export interface Feedback {
+  id: string;
+  matchId: string;
+  result: 'very_satisfied' | 'satisfied' | 'neutral' | 'dissatisfied' | 'very_dissatisfied';
+  score?: number;
+  remark?: string;
+  createdAt: string;
+  match?: MatchRecord;
+}
+
+export interface CreateMemberRequest {
+  name: string;
+  gender: 'male' | 'female';
+  age: number;
+  education: string;
+  income: string;
+  height: number;
+  avatar?: string;
+  photos?: string[];
+  hobbies?: string[];
+  bio?: string;
+  partnerRequirements?: PartnerRequirement;
+}
+
+export interface UpdateMemberRequest extends Partial<CreateMemberRequest> {}
+
+export interface MatchResult {
+  pairs: Array<{
+    memberId: string;
+    targetMemberId: string;
+    score: number;
+  }>;
+  calculatedAt: string;
+}
+
+export interface CreateFeedbackRequest {
+  matchId: string;
+  result: 'very_satisfied' | 'satisfied' | 'neutral' | 'dissatisfied' | 'very_dissatisfied';
+  score?: number;
+  remark?: string;
+}

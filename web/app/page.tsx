@@ -18,10 +18,10 @@ export default function HomePage() {
         
         {/* Content */}
         <div className="relative z-10 max-w-3xl mx-auto text-center px-4">
-          <h1 className="text-5xl md:text-7xl font-light text-white mb-6 tracking-wide">
+          <h1 className="text-5xl md:text-7xl font-light text-white mb-6 tracking-wide font-lexend">
             AI Match
           </h1>
-          <p className="text-xl md:text-2xl text-white/90 mb-10 font-light leading-relaxed">
+          <p className="text-xl md:text-2xl text-white/90 mb-10 font-light leading-relaxed font-source">
             用科技遇见爱情 · 智能匹配，与你灵魂契合的人
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -58,35 +58,35 @@ export default function HomePage() {
           </h2>
           <div className="grid md:grid-cols-3 gap-12">
             <div className="text-center">
-              <div className="w-16 h-16 mx-auto mb-6 rounded-full bg-green-50 flex items-center justify-center">
-                <svg className="w-8 h-8 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <div className="w-16 h-16 mx-auto mb-6 rounded-full bg-slate-100 flex items-center justify-center">
+                <svg className="w-8 h-8 text-slate-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
                 </svg>
               </div>
-              <h3 className="text-xl font-medium text-gray-800 mb-3">智能匹配</h3>
-              <p className="text-gray-500 leading-relaxed">
+              <h3 className="text-xl font-medium text-slate-800 mb-3">智能匹配</h3>
+              <p className="text-slate-500 leading-relaxed">
                 AI 算法分析性格、兴趣、价值观，为你找到最契合的TA
               </p>
             </div>
             <div className="text-center">
-              <div className="w-16 h-16 mx-auto mb-6 rounded-full bg-green-50 flex items-center justify-center">
-                <svg className="w-8 h-8 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <div className="w-16 h-16 mx-auto mb-6 rounded-full bg-slate-100 flex items-center justify-center">
+                <svg className="w-8 h-8 text-slate-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
                 </svg>
               </div>
-              <h3 className="text-xl font-medium text-gray-800 mb-3">真实可靠</h3>
-              <p className="text-gray-500 leading-relaxed">
+              <h3 className="text-xl font-medium text-slate-800 mb-3">真实可靠</h3>
+              <p className="text-slate-500 leading-relaxed">
                 严格实名认证，确保每位用户都是真实可靠的寻爱者
               </p>
             </div>
             <div className="text-center">
-              <div className="w-16 h-16 mx-auto mb-6 rounded-full bg-green-50 flex items-center justify-center">
-                <svg className="w-8 h-8 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <div className="w-16 h-16 mx-auto mb-6 rounded-full bg-slate-100 flex items-center justify-center">
+                <svg className="w-8 h-8 text-slate-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
                 </svg>
               </div>
-              <h3 className="text-xl font-medium text-gray-800 mb-3">隐私保护</h3>
-              <p className="text-gray-500 leading-relaxed">
+              <h3 className="text-xl font-medium text-slate-800 mb-3">隐私保护</h3>
+              <p className="text-slate-500 leading-relaxed">
                 完善的隐私保护机制，你的故事只与对的人分享
               </p>
             </div>
@@ -99,16 +99,16 @@ export default function HomePage() {
         <div className="max-w-4xl mx-auto">
           <div className="grid grid-cols-3 gap-8 text-center">
             <div>
-              <div className="text-4xl font-light text-green-500 mb-2">10万+</div>
-              <div className="text-gray-500">注册用户</div>
+              <div className="text-4xl font-light text-slate-700 mb-2">10万+</div>
+              <div className="text-slate-500">注册用户</div>
             </div>
             <div>
-              <div className="text-4xl font-light text-green-500 mb-2">5万+</div>
-              <div className="text-gray-500">成功配对</div>
+              <div className="text-4xl font-light text-slate-700 mb-2">5万+</div>
+              <div className="text-slate-500">成功配对</div>
             </div>
             <div>
-              <div className="text-4xl font-light text-green-500 mb-2">98%</div>
-              <div className="text-gray-500">满意度</div>
+              <div className="text-4xl font-light text-slate-700 mb-2">98%</div>
+              <div className="text-slate-500">满意度</div>
             </div>
           </div>
         </div>
@@ -124,12 +124,12 @@ export default function HomePage() {
             backgroundPosition: 'center',
           }}
         >
-          <div className="absolute inset-0 bg-green-500/80 flex items-center justify-center">
+          <div className="absolute inset-0 bg-slate-800/90 flex items-center justify-center">
             <div className="text-center text-white px-4">
               <h2 className="text-3xl font-light mb-4">准备好遇见你的TA了吗？</h2>
               <p className="text-white/80 mb-8">立即开始你的寻爱之旅</p>
               <Link href="/profile">
-                <Button size="lg" className="bg-white text-green-600 hover:bg-white/90 px-8">
+                <Button size="lg" className="bg-white text-slate-800 hover:bg-white/90 px-8">
                   立即开始
                 </Button>
               </Link>

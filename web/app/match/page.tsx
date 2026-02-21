@@ -176,7 +176,7 @@ export default function MatchPage() {
   const currentMatch = matches[currentIndex];
 
   return (
-    <div className="min-h-screen bg-gray-50 pt-16">
+    <div className="min-h-screen bg-slate-50 pt-16">
       <main className="max-w-7xl mx-auto px-4 py-8">
         {/* Header with layout toggle */}
         <div className="flex justify-between items-center mb-8">
@@ -248,7 +248,7 @@ export default function MatchPage() {
                   </Button>
                   <Button
                     size="lg"
-                    className="flex-1 h-14 text-lg bg-green-500 hover:bg-green-600"
+                    className="flex-1 h-14 text-lg bg-slate-800 hover:bg-slate-700"
                     onClick={() => handleLike(currentMatch.id)}
                   >
                     <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -274,7 +274,7 @@ export default function MatchPage() {
             </div>
             <h3 className="text-xl font-medium text-gray-800 mb-2">今日推荐已看完</h3>
             <p className="text-gray-500 mb-6">明天再来发现新的缘分吧</p>
-            <Button className="bg-green-500 hover:bg-green-600" onClick={() => {
+            <Button className="bg-slate-800 hover:bg-slate-700" onClick={() => {
               setCurrentIndex(0);
               setMatches(matches.map(m => ({ ...m, status: 'pending' as const })));
             }}>

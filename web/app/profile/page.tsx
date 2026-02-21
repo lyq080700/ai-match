@@ -34,7 +34,7 @@ export default function ProfilePage() {
   });
 
   return (
-    <div className="min-h-screen bg-gray-50 pt-16">
+    <div className="min-h-screen bg-slate-50 pt-16">
       <main className="max-w-5xl mx-auto px-4 py-8 space-y-8">
         {/* Profile Card */}
         <motion.div
@@ -77,7 +77,7 @@ export default function ProfilePage() {
                 <Button 
                   variant={isEditing ? "default" : "outline"} 
                   onClick={() => setIsEditing(!isEditing)}
-                  className="mt-4"
+                  className="mt-4 bg-slate-800 hover:bg-slate-700 border-slate-800"
                 >
                   {isEditing ? '保存' : '编辑资料'}
                 </Button>
@@ -145,7 +145,7 @@ export default function ProfilePage() {
                     initial={{ opacity: 0, scale: 0.8 }}
                     animate={{ opacity: 1, scale: 1 }}
                     transition={{ delay: index * 0.1 }}
-                    className="px-4 py-2 bg-green-50 text-green-700 rounded-full text-sm"
+                    className="px-4 py-2 bg-slate-100 text-slate-700 rounded-full text-sm"
                   >
                     {hobby}
                   </motion.span>
